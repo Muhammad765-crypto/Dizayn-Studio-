@@ -1,0 +1,32 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Raleway:wght@400;500;600&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.collection-h1{
+    font-size: 38px;
+    font-weight: 600;
+    color: white;
+    margin-left: 120px;
+    margin-top: 150px;
+    font-family: 'Cinzel', serif;
+}
+
+.collection-p{
+    font-size: 22px;
+    font-weight: 400;
+    color: white;
+    margin-top: 20px;
+    margin-left: 120px;
+    font-family: 'Raleway', sans-serif;
+}
+
+.collection-img{
+    margin-top: 70px;
+    margin-left: 120px;
+    height: 625px;
+    width: 1300px;
+}

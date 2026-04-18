@@ -1,0 +1,103 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Lato:wght@400;700&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.creators {
+  padding: 80px 120px;
+  background: #2b2b2b;
+  color: #fff;
+  font-family: 'Lato', sans-serif;
+}
+
+/* header */
+.creators__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 40px;
+}
+
+.creators__title {
+  font-size: 38px;
+  font-weight: 600;
+  font-family: 'Bebas Neue', sans-serif;
+  letter-spacing: 1px;
+}
+
+.creators__subtitle {
+  color: #858584;
+  margin-top: 10px;
+}
+
+/* button */
+.creators__btn {
+  padding: 12px 24px;
+  border: 2px solid #a259ff;
+  background: transparent;
+  color: #fff;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: 0.3s;
+  text-decoration: none;
+}
+
+.creators__btn:hover {
+  background: #a259ff;
+}
+
+/* grid */
+.creators__grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+/* card */
+.creators__card {
+  background: #3b3b3b;
+  padding: 20px;
+  border-radius: 20px;
+  text-align: center;
+  position: relative;
+}
+
+/* rank */
+.creators__rank {
+  position: absolute;
+  top: 15px;
+  left: 15px;
+  background: #2b2b2b;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* avatar */
+.creators__avatar {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  margin: 20px auto;
+}
+
+/* text */
+.creators__name {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.creators__sales {
+  margin-top: 8px;
+  color: #858584;
+}
+
+.creators__sales-label {
+  color: #858584;
+}

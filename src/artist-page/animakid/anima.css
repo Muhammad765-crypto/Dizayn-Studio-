@@ -1,0 +1,189 @@
+@import url('https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Jost:wght@400;500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.imgAnima {
+    width: 100%;
+}
+
+.avatar {
+    position: absolute;
+    margin-left: -1300px;
+    margin-top: 300px;
+    height: 120px;
+    width: 120px;
+    border-radius: 18px;
+}
+
+.anima-text {
+    margin-top: 100px;
+    margin-left: 225px;
+    font-size: 51px;
+    font-weight: 600;
+    font-family: 'Abril Fatface', serif;
+}
+
+.disc-bola2 {
+    display: flex;
+    margin-top: 30px;
+    margin-left: 225px;
+    color: white;
+    gap: 60px;
+    line-height: 38px;
+}
+
+.bio {
+    font-size: 22px;
+    font-weight: 700;
+    margin-top: 30px;
+    margin-left: 225px;
+    color: #858584;
+}
+
+.THE {
+    font-size: 22px;
+    font-weight: 700;
+    margin-top: 30px;
+    margin-left: 225px;
+    line-height: 160%;
+    font-family: 'Jost', sans-serif;
+}
+
+.link{
+    margin-top: 30px;
+    margin-left: 225px;
+    color: #858584;
+    font-size: 22px;
+    font-weight: 700;
+}
+
+.icons2{
+    margin-left: 225px;
+    margin-top: 10px;
+}
+
+.anima-btn1{
+    position: absolute;
+    margin-top: -375px;
+    margin-left: 979px;
+    display: flex;
+    height: 60px;
+    width: 186px;
+    background-color: #A259FF;
+    border: none;
+    border-radius: 20px;
+    transition: 0.4s;
+}
+
+.copy{
+    height: 20px;
+    width: 20px;
+    margin-top: 20px;
+    margin-left: 20px;
+}
+
+.anima-btn1 p{
+    color: white;
+    margin-top: 20px;
+    margin-left: 12px;
+}
+
+
+.anima-btn2{
+    position: absolute;
+    margin-top: -375px;
+    margin-left: 1190px;
+    display: flex;
+    height: 60px;
+    width: 186px;
+    background-color: #2B2B2B;
+    border: 1px solid #A259FF;
+    border-radius: 20px;
+    transition: 0.4s;
+}
+
+.plus{
+    height: 20px;
+    width: 20px;
+    margin-top: 20px;
+    margin-left: 20px;
+}
+
+.anima-btn2 p{
+    color: white;
+    margin-top: 20px;
+    margin-left: 12px;
+    font-size: 18px;
+}
+
+:hover.anima-btn1{
+    background-color: #2B2B2B;
+    border: 1px solid #A259FF;
+    color: #A259FF;
+}
+
+:hover.anima-btn2{
+    background-color: #7206ff71;
+    border: 1px solid #2B2B2B;
+    color: #A259FF;
+}
+
+
+.anima-gird{
+    height: 1727px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 90px;
+    background: #3B3B3B;
+    padding-left: 185px;
+    padding-top: 80px;
+}
+
+.anima-card{
+    height: 469px;
+    width: 330px;
+    background: #2B2B2B;
+    border-radius: 20px;
+}
+
+.anima-card-name{
+    margin-top: 20px;
+    margin-left: 30px;
+    font-size: 22px;
+}
+
+.nik{
+    display: flex;
+    gap: 12px;
+    margin-top: 5px;
+}
+
+.anima-card-avatar{
+    height: 24px;
+    width: 24px;
+    border-radius: 24px;
+    margin-left: 30px;
+}
+
+.anima-price-label{
+    color: #858584;
+}
+
+.anima-card-prices{
+    display: flex;
+    line-height: 160%;
+    margin-left: 30px;
+    gap: 85px;
+    margin-top: 10px;
+}
+
+.bolim{
+    display: flex;
+    gap: 300px;
+    margin-left: 284px;
+    margin-top: 71px;
+}

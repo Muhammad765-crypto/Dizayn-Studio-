@@ -1,0 +1,126 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.ft-body{
+    background: #3B3B3B;
+    height: 334px;
+    width: 100%;
+    margin-top: 80px;
+}
+
+.input1{
+    margin-top: 40px;
+    border-radius: 20px;
+    height: 60px;
+    width: 425px;
+    border: none;
+    color: black;
+    padding-top: -20px;
+    padding-left: 20px;
+    font-size: 18px;
+}
+
+::placeholder{
+    color: black;
+    font-size: 18px;
+}
+
+.obuna{
+    height: 60px;
+    width: 211px;
+    position: absolute;
+    background: #A259FF;
+    color: white;
+    margin-top: 40px;
+    margin-left: -210px;
+    border-radius: 20px;
+    border: none;
+}
+
+.img22{
+    margin-top: 40px;
+    margin-left: 146px;
+}
+
+footer{
+    display: flex;
+    margin-left: 100px;
+}
+
+.bola{
+    display: flex;
+}
+
+.ft-text{
+    color:  white;
+    margin-top: 40px;
+    margin-left: 12px;
+}
+
+.ft-p{
+    color:  #CCCCCC;
+    margin-top: 30px;
+    margin-left: 146px;
+    width: 238px;
+}
+
+.ft-p2{
+    margin-top: 20px;
+    margin-left: 146px;
+    color: #CCCCCC;   
+}
+
+.imgNechchidur{
+    margin-top: 15px;
+    margin-left: 146px;
+}
+
+.ft-ota2 h1{
+    color:  white;
+    margin-top: 40px;
+    margin-left: 84px;  
+}
+
+.ft-ota2 p{
+    margin-top: 22px;
+    margin-left: 89px;
+    color: #CCCCCC  ;
+}
+
+.ft-ota3 h1{
+    color:  white;
+    margin-top: 40px;
+    margin-left: 145px;
+}
+
+.ft-ota3 p{
+    color: #CCCCCC;
+    margin-top: 25px;
+    margin-left: 144px;
+}
+
+.ft-ota3 input{
+    margin-left: 144px;
+}
+
+hr{
+    margin-top: 30px;
+    width: 1400px;
+    margin-left: 100px;
+}
+
+.ppp{
+    margin-top: 20px;
+    margin-left: 100px;
+    color: #CCCCCC;
+}
+
+:hover.obuna{
+    background-color: #3B3B3B;
+    border: 1px solid #A259FF;
+}

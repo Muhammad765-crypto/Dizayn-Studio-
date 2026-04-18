@@ -1,0 +1,129 @@
+@import url('https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;700&family=Karla:wght@400;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.img7 {
+    width: 100%;
+    margin-top: 20px;
+}
+
+.how-text1 {
+    margin-top: 40px;
+    margin-left: 115px;
+    color: white;
+    font-family: 'Libre Baskerville', serif;
+}
+
+.how-p {
+    margin-top: 10px;
+    margin-left: 115px;
+    color: white;
+    font-size: 22px;
+    font-weight: 400;
+    line-height: 120%;
+    font-family: 'Karla', sans-serif;
+}
+
+.how-bola {
+    height: 439px;
+    width: 330px;
+    background: #3B3B3B;
+    border-radius: 20px;
+    margin-left: 55px;
+    color: white;
+    margin-top: 48px;
+}
+
+.img8 {
+    margin-top: 10px;
+    margin-left: 40px;
+}
+
+.how-text {
+    margin-top: 20px;
+    margin-left: 30px;
+}
+
+.how-p2 {
+    margin-top: 10px;
+    margin-left: 30px;
+    line-height: 140%;
+}
+
+.how-ota {
+    display: flex;
+    justify-content: space-around;
+}
+
+.how-ota2 {
+    height: 430px;
+    width: 1050px;
+    background: #3B3B3B;
+    border-radius: 10px;
+    margin-top: 40px;
+    margin-left: 285px;
+}
+
+.img11 {
+    margin-top: 60px;
+}
+
+.how-ota2 {
+    display: flex;
+    justify-content: space-around;
+}
+
+.how-text3 {
+    color: white;
+    margin-top: 79px;
+    width: 325px;
+    font-size: 38px;
+}
+
+.how-p3 {
+    margin-top: 10px;
+    color: white;
+    font-size: 22px;
+    font-weight: 400;
+    line-height: 160%;
+    width: 325px;
+}
+
+.input1{
+    margin-top: 40px;
+    border-radius: 20px;
+    height: 60px;
+    width: 425px;
+    border: none;
+    color: black;
+    padding-top: -20px;
+    padding-left: 20px;
+    font-size: 18px;
+}
+
+::placeholder{
+    color: black;
+    font-size: 18px;
+}
+
+.obuna{
+    height: 60px;
+    width: 211px;
+    position: absolute;
+    background: #A259FF;
+    color: white;
+    margin-top: 40px;
+    margin-left: -210px;
+    border-radius: 20px;
+    border: none;
+    transition: 0.5s;
+}
+
+:hover.obuna{
+    background-color: #3B3B3B;
+    border: 1px solid #A259FF;
+}
